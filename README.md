@@ -70,7 +70,7 @@ I am committed to lifelong learning and continuously building my skillset to sta
 
 ## 📫 Let's Connect!
 
-- 🌐 [LinkedIn](https://www.linkedin.com/in/riham-hanifa-818007343)
+- 🌐 [LinkedIn](https://github.com/MHRAhamed)
 
 ---
 
