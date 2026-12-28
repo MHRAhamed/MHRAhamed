@@ -128,12 +128,40 @@
 
 ## Tech Stack & Capabilities
 
-| Domain | Technologies |
-| :--- | :--- |
-| **Core Languages** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c,cpp,cs,python,java,js,php&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=c,cpp,cs,python,java,js,php&theme=light" /><img alt="Core Languages" height="36" src="https://skillicons.dev/icons?i=c,cpp,cs,python,java,js,php&theme=dark" /></picture> |
-| **Web & Mobile** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,flutter,firebase,vercel&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,flutter,firebase,vercel&theme=light" /><img alt="Web and Mobile" height="36" src="https://skillicons.dev/icons?i=html,css,flutter,firebase,vercel&theme=dark" /></picture> |
-| **Data & Tooling** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,linux,windows&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,linux,windows&theme=light" /><img alt="Data and Tooling" height="36" src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,linux,windows&theme=dark" /></picture> |
-| **AI & Security Track** | ![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Deep Learning](https://img.shields.io/badge/Deep_Learning-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white) ![OSINT](https://img.shields.io/badge/OSINT_Research-0F172A?style=flat-square&logo=hackthebox&logoColor=9FEF00) |
+**Core Languages**
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c,cpp,cs,python,java,js,php&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=c,cpp,cs,python,java,js,php&theme=light" />
+    <img alt="Core Languages" src="https://skillicons.dev/icons?i=c,cpp,cs,python,java,js,php&theme=dark" />
+  </picture>
+</p>
+
+**Web, Mobile & Cloud**
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,flutter,firebase,vercel&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,flutter,firebase,vercel&theme=light" />
+    <img alt="Web, Mobile and Cloud" src="https://skillicons.dev/icons?i=html,css,flutter,firebase,vercel&theme=dark" />
+  </picture>
+</p>
+
+**Databases & Developer Tooling**
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,linux,windows&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,linux,windows&theme=light" />
+    <img alt="Databases and Developer Tooling" src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,linux,windows&theme=dark" />
+  </picture>
+</p>
+
+**AI & Security Track**
+<p>
+  <img alt="Machine Learning" src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
+  <img alt="Deep Learning" src="https://img.shields.io/badge/Deep_Learning-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
+  <img alt="Kali Linux" src="https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" />
+  <img alt="OSINT" src="https://img.shields.io/badge/OSINT_Research-0F172A?style=flat-square&logo=hackthebox&logoColor=9FEF00" />
+</p>
 
 <!-- Uncomment once you add your TryHackMe username and/or Hack The Box numeric user ID:
 <p align="center">
