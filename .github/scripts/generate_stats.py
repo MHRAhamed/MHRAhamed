@@ -873,6 +873,31 @@ def main() -> int:
             print(f"[warn] GraphQL fetch failed ({exc}); trying REST API...", file=sys.stderr)
             stats = fetch_stats_rest(args.username, token)
 
+    # Shields.io dynamic endpoint JSONs (auto-updated real metrics, no hardcoding)
+    badge_payloads = {
+        "badge-streak.json": {
+            "schemaVersion": 1,
+            "label": "Current Streak",
+            "message": f"{stats['current_streak']} Days Active",
+            "color": "22c55e",
+        },
+        "badge-contribs.json": {
+            "schemaVersion": 1,
+            "label": "Contributions",
+            "message": f"{_fmt_num(stats['total_contributions'])} (1Y)",
+            "color": "0284c7",
+        },
+        "badge-repos.json": {
+            "schemaVersion": 1,
+            "label": "Public Repos",
+            "message": f"{_fmt_num(stats['public_repos'])} Original",
+            "color": "7c3aed",
+        },
+    }
+    for fname, data in badge_payloads.items():
+        (out_dir / fname).write_text(json.dumps(data, indent=2), encoding="utf-8")
+        print(f"[ok] Wrote {out_dir / fname}")
+
     for theme in ("dark", "light"):
         outputs = {
             f"hero-{theme}.svg": render_hero_svg(stats, theme),
