@@ -131,8 +131,8 @@
 **Core Languages**
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c,cpp,cs,python,java,js,php&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=c,cpp,cs,python,java,js,php&theme=light" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c%2Ccpp%2Ccs%2Cpython%2Cjava%2Cjs%2Cphp&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=c%2Ccpp%2Ccs%2Cpython%2Cjava%2Cjs%2Cphp&theme=light" />
     <img alt="Core Languages" src="https://skillicons.dev/icons?i=c,cpp,cs,python,java,js,php&theme=dark" />
   </picture>
 </p>
@@ -140,8 +140,8 @@
 **Web, Mobile & Cloud**
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,flutter,firebase,vercel&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,flutter,firebase,vercel&theme=light" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html%2Ccss%2Cflutter%2Cfirebase%2Cvercel&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html%2Ccss%2Cflutter%2Cfirebase%2Cvercel&theme=light" />
     <img alt="Web, Mobile and Cloud" src="https://skillicons.dev/icons?i=html,css,flutter,firebase,vercel&theme=dark" />
   </picture>
 </p>
@@ -149,8 +149,8 @@
 **Databases & Developer Tooling**
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,linux,windows&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,linux,windows&theme=light" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql%2Cmongodb%2Cgit%2Cgithub%2Cvscode%2Clinux%2Cwindows&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mysql%2Cmongodb%2Cgit%2Cgithub%2Cvscode%2Clinux%2Cwindows&theme=light" />
     <img alt="Databases and Developer Tooling" src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,linux,windows&theme=dark" />
   </picture>
 </p>
