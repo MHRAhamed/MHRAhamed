@@ -1,0 +1,36 @@
+<svg width="900" height="224" viewBox="0 0 900 224" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="30-Day Contribution Velocity Chart">
+  <defs>
+    <linearGradient id="area-grad-dark" x1="0" y1="62" x2="0" y2="186" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.01"/>
+    </linearGradient>
+    <linearGradient id="line-grad-dark" x1="52" y1="0" x2="872" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818cf8"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <clipPath id="plot-clip-dark">
+      <rect x="48" y="56" width="828" height="134"/>
+    </clipPath>
+  </defs>
+  <style>
+    .title { font: 700 16px 'Segoe UI', Ubuntu, sans-serif; fill: #f1f5f9; }
+    .meta  { font: 500 11px 'SFMono-Regular', Consolas, monospace; fill: #94a3b8; }
+    .badge { font: 700 11px 'SFMono-Regular', Consolas, monospace; fill: #38bdf8; }
+    .axis  { font: 500 10px 'SFMono-Regular', Consolas, monospace; fill: #64748b; }
+    .peak  { font: 700 10.5px 'SFMono-Regular', Consolas, monospace; fill: #38bdf8; }
+  </style>
+  <rect x="0.5" y="0.5" width="899" height="223" rx="12" fill="#0f172a" stroke="#334155"/>
+  <circle cx="28" cy="28" r="4.5" fill="#818cf8"/>
+  <text x="40" y="33" class="title">30-Day Contribution Velocity</text>
+  <rect x="720" y="16" width="152" height="24" rx="12" fill="#0c2d3f" stroke="#0284c7" stroke-width="1"/>
+  <text x="796" y="32" class="badge" text-anchor="middle">375 CONTRIBS / 30D</text>
+  <line x1="52" y1="186.0" x2="872" y2="186.0" stroke="#1e293b" stroke-dasharray="3 4"/><text x="42" y="189.5" class="axis" text-anchor="end">0</text><line x1="52" y1="144.7" x2="872" y2="144.7" stroke="#1e293b" stroke-dasharray="3 4"/><text x="42" y="148.2" class="axis" text-anchor="end">10</text><line x1="52" y1="103.3" x2="872" y2="103.3" stroke="#1e293b" stroke-dasharray="3 4"/><text x="42" y="106.8" class="axis" text-anchor="end">20</text><line x1="52" y1="62.0" x2="872" y2="62.0" stroke="#1e293b" stroke-dasharray="3 4"/><text x="42" y="65.5" class="axis" text-anchor="end">30</text>
+  <g clip-path="url(#plot-clip-dark)">
+    <path d="M 52.00 132.27 C 56.71 134.33, 70.85 142.60, 80.28 144.67 C 89.70 146.73, 99.13 144.67, 108.55 144.67 C 117.98 144.67, 127.40 145.36, 136.83 144.67 C 146.25 143.98, 155.68 141.22, 165.10 140.53 C 174.53 139.84, 183.95 139.84, 193.38 140.53 C 202.80 141.22, 212.23 145.36, 221.66 144.67 C 231.08 143.98, 240.51 138.47, 249.93 136.40 C 259.36 134.33, 268.78 131.58, 278.21 132.27 C 287.63 132.96, 297.06 140.53, 306.48 140.53 C 315.91 140.53, 325.33 132.96, 334.76 132.27 C 344.18 131.58, 353.61 134.33, 363.03 136.40 C 372.46 138.47, 381.89 143.98, 391.31 144.67 C 400.74 145.36, 410.16 142.60, 419.59 140.53 C 429.01 138.47, 438.44 140.53, 447.86 132.27 C 457.29 124.00, 466.71 90.24, 476.14 90.93 C 485.56 91.62, 494.99 129.51, 504.41 136.40 C 513.84 143.29, 523.26 138.47, 532.69 132.27 C 542.11 126.07, 551.54 98.51, 560.97 99.20 C 570.39 99.89, 579.82 139.84, 589.24 136.40 C 598.67 132.96, 608.09 86.80, 617.52 78.53 C 626.94 70.27, 636.37 72.33, 645.79 86.80 C 655.22 101.27, 664.64 152.24, 674.07 165.33 C 683.49 178.42, 692.92 162.58, 702.34 165.33 C 711.77 168.09, 721.20 185.31, 730.62 181.87 C 740.05 178.42, 749.47 155.69, 758.90 144.67 C 768.32 133.64, 777.75 113.67, 787.17 115.73 C 796.60 117.80, 806.02 155.69, 815.45 157.07 C 824.87 158.44, 834.30 128.82, 843.72 124.00 C 853.15 119.18, 867.29 127.44, 872.00 128.13 L 872.00 186.00 L 52.00 186.00 Z" fill="url(#area-grad-dark)"/>
+    <path d="M 52.00 132.27 C 56.71 134.33, 70.85 142.60, 80.28 144.67 C 89.70 146.73, 99.13 144.67, 108.55 144.67 C 117.98 144.67, 127.40 145.36, 136.83 144.67 C 146.25 143.98, 155.68 141.22, 165.10 140.53 C 174.53 139.84, 183.95 139.84, 193.38 140.53 C 202.80 141.22, 212.23 145.36, 221.66 144.67 C 231.08 143.98, 240.51 138.47, 249.93 136.40 C 259.36 134.33, 268.78 131.58, 278.21 132.27 C 287.63 132.96, 297.06 140.53, 306.48 140.53 C 315.91 140.53, 325.33 132.96, 334.76 132.27 C 344.18 131.58, 353.61 134.33, 363.03 136.40 C 372.46 138.47, 381.89 143.98, 391.31 144.67 C 400.74 145.36, 410.16 142.60, 419.59 140.53 C 429.01 138.47, 438.44 140.53, 447.86 132.27 C 457.29 124.00, 466.71 90.24, 476.14 90.93 C 485.56 91.62, 494.99 129.51, 504.41 136.40 C 513.84 143.29, 523.26 138.47, 532.69 132.27 C 542.11 126.07, 551.54 98.51, 560.97 99.20 C 570.39 99.89, 579.82 139.84, 589.24 136.40 C 598.67 132.96, 608.09 86.80, 617.52 78.53 C 626.94 70.27, 636.37 72.33, 645.79 86.80 C 655.22 101.27, 664.64 152.24, 674.07 165.33 C 683.49 178.42, 692.92 162.58, 702.34 165.33 C 711.77 168.09, 721.20 185.31, 730.62 181.87 C 740.05 178.42, 749.47 155.69, 758.90 144.67 C 768.32 133.64, 777.75 113.67, 787.17 115.73 C 796.60 117.80, 806.02 155.69, 815.45 157.07 C 824.87 158.44, 834.30 128.82, 843.72 124.00 C 853.15 119.18, 867.29 127.44, 872.00 128.13" fill="none" stroke="url(#line-grad-dark)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <circle cx="617.52" cy="78.53" r="6" fill="#38bdf8" opacity="0.25"/><circle cx="617.52" cy="78.53" r="3.5" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/><text x="617.52" y="67.53" class="peak" text-anchor="middle">Peak: 26 (12-24)</text>
+  <text x="52.0" y="210" class="axis" text-anchor="start">12-04</text><text x="249.9" y="210" class="axis" text-anchor="middle">12-11</text><text x="476.1" y="210" class="axis" text-anchor="middle">12-19</text><text x="674.1" y="210" class="axis" text-anchor="middle">12-26</text><text x="872.0" y="210" class="axis" text-anchor="end">01-02</text>
+  
+</svg>

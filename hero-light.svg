@@ -1,0 +1,99 @@
+<svg width="900" height="232" viewBox="0 0 900 232" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Riham Ahamed Hero Banner">
+  <defs>
+    <linearGradient id="hero-bg-light" x1="0" y1="0" x2="900" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+    <linearGradient id="brand-grad-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="50%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#0d9488"/>
+    </linearGradient>
+    <linearGradient id="scan-grad-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0284c7" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#0d9488" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow1-light" cx="15%" cy="15%" r="48%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2-light" cx="88%" cy="85%" r="45%">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#e2e8f0" opacity="0.85"/>
+    </pattern>
+    <clipPath id="hero-clip-light">
+      <rect x="0.5" y="0.5" width="899" height="231" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .eyebrow { font: 600 11px 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; fill: #0284c7; letter-spacing: 0.14em; }
+    .name { font: 800 44px 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; fill: #0f172a; letter-spacing: -0.02em; }
+    .role { font: 500 16px 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; fill: #334155; }
+    .mono { font: 600 11px 'SFMono-Regular', Consolas, monospace; fill: #475569; }
+    .pill-txt { font: 700 10.5px 'SFMono-Regular', Consolas, monospace; fill: #0284c7; letter-spacing: 0.08em; }
+    .kpi-v { font: 800 19px 'Segoe UI', Ubuntu, sans-serif; fill: #0f172a; }
+    .kpi-l { font: 600 10px 'SFMono-Regular', Consolas, monospace; fill: #475569; letter-spacing: 0.08em; }
+    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @keyframes scan { 0% { transform: translateX(-320px); } 100% { transform: translateX(920px); } }
+    .dot-pulse { animation: pulse 2s ease-in-out infinite; }
+    .scan-bar { animation: scan 6.5s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#hero-clip-light)">
+    <rect width="900" height="232" fill="url(#hero-bg-light)"/>
+    <rect width="900" height="232" fill="url(#dots-light)"/>
+    <rect width="900" height="232" fill="url(#glow1-light)"/>
+    <rect width="900" height="232" fill="url(#glow2-light)"/>
+
+    <!-- Top brand bar & animated scan beam -->
+    <rect x="0" y="0" width="900" height="3" fill="url(#brand-grad-light)"/>
+    <rect class="scan-bar" x="0" y="0" width="280" height="3" fill="url(#scan-grad-light)"/>
+
+    <!-- Eyebrow + Availability Pill -->
+    <text x="40" y="46" class="eyebrow">// MHRAHAMED · SRI LANKA</text>
+    <g transform="translate(658, 28)">
+      <rect width="202" height="26" rx="13" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1"/>
+      <circle cx="16" cy="13" r="4" fill="#059669" class="dot-pulse"/>
+      <text x="29" y="16.5" class="pill-txt">OPEN TO COLLAB &amp; HIRE</text>
+    </g>
+
+    <!-- Main Name & Role -->
+    <text x="40" y="102" class="name">Riham Ahamed</text>
+    <rect x="40" y="114" width="68" height="4" rx="2" fill="url(#brand-grad-light)"/>
+    <text x="40" y="142" class="role">Associate Software Developer  ·  AI &amp; Cybersecurity  ·  BIT @ University of Moratuwa</text>
+
+    <!-- Bottom Live KPI Ribbon -->
+    <line x1="40" y1="166" x2="860" y2="166" stroke="#e2e8f0" stroke-width="1"/>
+
+    <g transform="translate(40, 180)">
+      <text x="0" y="14" class="kpi-v">1,582</text>
+      <text x="0" y="30" class="kpi-l">CONTRIBUTIONS (1Y)</text>
+    </g>
+    <line x1="210" y1="178" x2="210" y2="212" stroke="#e2e8f0" stroke-width="1"/>
+
+    <g transform="translate(232, 180)">
+      <text x="0" y="14" class="kpi-v">17</text>
+      <text x="0" y="30" class="kpi-l">ORIGINAL REPOS</text>
+    </g>
+    <line x1="392" y1="178" x2="392" y2="212" stroke="#e2e8f0" stroke-width="1"/>
+
+    <g transform="translate(414, 180)">
+      <text x="0" y="14" class="kpi-v">26</text>
+      <text x="0" y="30" class="kpi-l">FOLLOWERS</text>
+    </g>
+    <line x1="560" y1="178" x2="560" y2="212" stroke="#e2e8f0" stroke-width="1"/>
+
+    <g transform="translate(582, 180)">
+      <text x="0" y="14" class="kpi-v">5</text>
+      <text x="0" y="30" class="kpi-l">STARS EARNED</text>
+    </g>
+
+    <text x="860" y="202" class="mono" text-anchor="end">AUTO-SYNCED · 2027-01-02</text>
+  </g>
+  <rect x="0.5" y="0.5" width="899" height="231" rx="14" stroke="#cbd5e1" stroke-width="1"/>
+</svg>
